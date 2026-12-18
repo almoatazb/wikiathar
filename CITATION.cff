@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use WIKIATHAR, please cite it as below."
+title: "WIKIATHAR: A Tool for Extracting, Measuring and Profiling Arabic-Source Lexical Borrowing across Languages from Wiktionary Category Data"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+authors:
+  - family-names: "Al-Said"
+    given-names: "Almoataz B."
+    affiliation: "Kuwait University; Cairo University"
+repository-code: "https://github.com/almoatazb/wikiathar"
+abstract: "Python package (standard library only) that reads a category-to-pages table of the English Wiktionary and extracts, for each recipient language, the pages documented as borrowed from Arabic (classical and dialect streams), with borrowing density, rankings, sensitivity analyses and a validation sample."
+keywords:
+  - Arabic
+  - lexical borrowing
+  - loanwords
+  - Wiktionary
+  - corpus linguistics
+  - computational linguistics
+  - reproducibility

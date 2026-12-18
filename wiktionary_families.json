@@ -1,0 +1,1460 @@
+{
+  "Afar": {
+    "code": "aa",
+    "wiktionary_family": "East Cushitic",
+    "top_family": "Afroasiatic (Cushitic)",
+    "geo_region": "Horn of Africa"
+  },
+  "Abkhaz": {
+    "code": "ab",
+    "wiktionary_family": "Abkhaz-Abaza",
+    "top_family": "Northwest Caucasian",
+    "geo_region": "Caucasus"
+  },
+  "Avestan": {
+    "code": "ae",
+    "wiktionary_family": "Central Iranian",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Afrikaans": {
+    "code": "af",
+    "wiktionary_family": "Low Franconian",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Akan": {
+    "code": "ak",
+    "wiktionary_family": "Central Tano",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Amharic": {
+    "code": "am",
+    "wiktionary_family": "Ethiopian Semitic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Aragonese": {
+    "code": "an",
+    "wiktionary_family": "Navarro-Aragonese",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Arabic": {
+    "code": "ar",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Assamese": {
+    "code": "as",
+    "wiktionary_family": "Bengali-Assamese",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Avar": {
+    "code": "av",
+    "wiktionary_family": "Avaro-Andian",
+    "top_family": "Northeast Caucasian",
+    "geo_region": "Caucasus"
+  },
+  "Aymara": {
+    "code": "ay",
+    "wiktionary_family": "Aymaran",
+    "top_family": "Aymaran",
+    "geo_region": "Unknown"
+  },
+  "Azerbaijani": {
+    "code": "az",
+    "wiktionary_family": "Oghuz",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Bashkir": {
+    "code": "ba",
+    "wiktionary_family": "Kipchak-Bulgar",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Belarusian": {
+    "code": "be",
+    "wiktionary_family": "East Slavic",
+    "top_family": "Indo-European (Slavic)",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Bulgarian": {
+    "code": "bg",
+    "wiktionary_family": "South Slavic",
+    "top_family": "Indo-European (Slavic)",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Bambara": {
+    "code": "bm",
+    "wiktionary_family": "East Manding",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Bengali": {
+    "code": "bn",
+    "wiktionary_family": "Bengali-Assamese",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Tibetan": {
+    "code": "bo",
+    "wiktionary_family": "Tibetic",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Breton": {
+    "code": "br",
+    "wiktionary_family": "Southwestern Brythonic",
+    "top_family": "Indo-European (Celtic)",
+    "geo_region": "Europe"
+  },
+  "Catalan": {
+    "code": "ca",
+    "wiktionary_family": "Occitano-Romance",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Chechen": {
+    "code": "ce",
+    "wiktionary_family": "Vainakh",
+    "top_family": "Northeast Caucasian",
+    "geo_region": "Caucasus"
+  },
+  "Corsican": {
+    "code": "co",
+    "wiktionary_family": "Italo-Romance",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Czech": {
+    "code": "cs",
+    "wiktionary_family": "West Slavic",
+    "top_family": "Indo-European (Slavic)",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Old Church Slavonic": {
+    "code": "cu",
+    "wiktionary_family": "South Slavic",
+    "top_family": "Indo-European (Slavic)",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Chuvash": {
+    "code": "cv",
+    "wiktionary_family": "Oghur",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Welsh": {
+    "code": "cy",
+    "wiktionary_family": "Western Brythonic",
+    "top_family": "Indo-European (Celtic)",
+    "geo_region": "Europe"
+  },
+  "Danish": {
+    "code": "da",
+    "wiktionary_family": "East Scandinavian",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "German": {
+    "code": "de",
+    "wiktionary_family": "High German",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Dhivehi": {
+    "code": "dv",
+    "wiktionary_family": "Insular Indo-Aryan",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Dzongkha": {
+    "code": "dz",
+    "wiktionary_family": "Tibetic",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Ewe": {
+    "code": "ee",
+    "wiktionary_family": "Gbe",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Greek": {
+    "code": "el",
+    "wiktionary_family": "Hellenic",
+    "top_family": "Indo-European (Hellenic)",
+    "geo_region": "Europe / Mediterranean"
+  },
+  "English": {
+    "code": "en",
+    "wiktionary_family": "Anglic",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Esperanto": {
+    "code": "eo",
+    "wiktionary_family": "constructed",
+    "top_family": "Constructed Language",
+    "geo_region": "Global"
+  },
+  "Spanish": {
+    "code": "es",
+    "wiktionary_family": "Castilian",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Estonian": {
+    "code": "et",
+    "wiktionary_family": "Finnic",
+    "top_family": "Uralic",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Basque": {
+    "code": "bas",
+    "wiktionary_family": "Vasconic",
+    "top_family": "Language Isolate (Basque)",
+    "geo_region": "Europe"
+  },
+  "Persian": {
+    "code": "fa",
+    "wiktionary_family": "Southwestern Iranian",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Fula": {
+    "code": "ff",
+    "wiktionary_family": "Fula-Wolof",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Finnish": {
+    "code": "fi",
+    "wiktionary_family": "Finnic",
+    "top_family": "Uralic",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Fijian": {
+    "code": "fj",
+    "wiktionary_family": "Central Pacific",
+    "top_family": "Austronesian",
+    "geo_region": "Southeast Asia / Pacific"
+  },
+  "Faroese": {
+    "code": "fo",
+    "wiktionary_family": "Insular Scandinavian",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "French": {
+    "code": "fr",
+    "wiktionary_family": "Oïl",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "West Frisian": {
+    "code": "fy",
+    "wiktionary_family": "Frisian",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Irish": {
+    "code": "ga",
+    "wiktionary_family": "Goidelic",
+    "top_family": "Indo-European (Celtic)",
+    "geo_region": "Europe"
+  },
+  "Scottish Gaelic": {
+    "code": "gd",
+    "wiktionary_family": "Goidelic",
+    "top_family": "Indo-European (Celtic)",
+    "geo_region": "Europe"
+  },
+  "Galician": {
+    "code": "gl",
+    "wiktionary_family": "Galician-Portuguese",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Gujarati": {
+    "code": "gu",
+    "wiktionary_family": "Western Indo-Aryan",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Hausa": {
+    "code": "ha",
+    "wiktionary_family": "West Chadic",
+    "top_family": "Afroasiatic (Chadic)",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Hebrew": {
+    "code": "he",
+    "wiktionary_family": "Canaanite",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Hindi": {
+    "code": "hi",
+    "wiktionary_family": "Hindustani",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Croatian": {
+    "code": "hr",
+    "wiktionary_family": "South Slavic",
+    "top_family": "Indo-European (Slavic)",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Haitian Creole": {
+    "code": "ht",
+    "wiktionary_family": "creole or pidgin",
+    "top_family": "Creole / Pidgin",
+    "geo_region": "Various"
+  },
+  "Hungarian": {
+    "code": "hu",
+    "wiktionary_family": "Ugric",
+    "top_family": "Uralic",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Armenian": {
+    "code": "hy",
+    "wiktionary_family": "Armenian",
+    "top_family": "Indo-European (Armenian)",
+    "geo_region": "Caucasus"
+  },
+  "Indonesian": {
+    "code": "id",
+    "wiktionary_family": "Malayic",
+    "top_family": "Austronesian",
+    "geo_region": "Southeast Asia / Pacific"
+  },
+  "Igbo": {
+    "code": "ig",
+    "wiktionary_family": "Igboid",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Icelandic": {
+    "code": "is",
+    "wiktionary_family": "Insular Scandinavian",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Italian": {
+    "code": "it",
+    "wiktionary_family": "Italo-Romance",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Japanese": {
+    "code": "ja",
+    "wiktionary_family": "Japonic",
+    "top_family": "Japonic",
+    "geo_region": "East Asia"
+  },
+  "Javanese": {
+    "code": "jv",
+    "wiktionary_family": "Malayo-Polynesian",
+    "top_family": "Austronesian",
+    "geo_region": "Southeast Asia / Pacific"
+  },
+  "Georgian": {
+    "code": "ka",
+    "wiktionary_family": "Georgian-Zan",
+    "top_family": "Kartvelian",
+    "geo_region": "Caucasus"
+  },
+  "Kazakh": {
+    "code": "kk",
+    "wiktionary_family": "Kipchak-Nogai",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Khmer": {
+    "code": "km",
+    "wiktionary_family": "Khmeric",
+    "top_family": "Austroasiatic",
+    "geo_region": "Southeast Asia"
+  },
+  "Kannada": {
+    "code": "kn",
+    "wiktionary_family": "Kannadoid",
+    "top_family": "Dravidian",
+    "geo_region": "South Asia"
+  },
+  "Korean": {
+    "code": "ko",
+    "wiktionary_family": "Koreanic",
+    "top_family": "Koreanic",
+    "geo_region": "East Asia"
+  },
+  "Kurdish": {
+    "code": "ku",
+    "wiktionary_family": "Kurdish",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Kyrgyz": {
+    "code": "ky",
+    "wiktionary_family": "Kyrgyz-Kipchak",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Latin": {
+    "code": "la",
+    "wiktionary_family": "Latino-Faliscan",
+    "top_family": "Indo-European (Italic)",
+    "geo_region": "Europe"
+  },
+  "Luxembourgish": {
+    "code": "lb",
+    "wiktionary_family": "High German",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Lao": {
+    "code": "lo",
+    "wiktionary_family": "Southwestern Tai",
+    "top_family": "Tai-Kadai",
+    "geo_region": "Southeast Asia"
+  },
+  "Lithuanian": {
+    "code": "lt",
+    "wiktionary_family": "East Baltic",
+    "top_family": "Indo-European (Baltic)",
+    "geo_region": "Europe"
+  },
+  "Latvian": {
+    "code": "lv",
+    "wiktionary_family": "East Baltic",
+    "top_family": "Indo-European (Baltic)",
+    "geo_region": "Europe"
+  },
+  "Malagasy": {
+    "code": "mg",
+    "wiktionary_family": "East Barito",
+    "top_family": "Austronesian",
+    "geo_region": "Southeast Asia / Pacific"
+  },
+  "Māori": {
+    "code": "mi",
+    "wiktionary_family": "Eastern Polynesian",
+    "top_family": "Austronesian",
+    "geo_region": "Southeast Asia / Pacific"
+  },
+  "Macedonian": {
+    "code": "mk",
+    "wiktionary_family": "South Slavic",
+    "top_family": "Indo-European (Slavic)",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Malayalam": {
+    "code": "ml",
+    "wiktionary_family": "Malayalamoid",
+    "top_family": "Dravidian",
+    "geo_region": "South Asia"
+  },
+  "Mongolian": {
+    "code": "mn",
+    "wiktionary_family": "Central Mongolic",
+    "top_family": "Mongolic",
+    "geo_region": "East / Central Asia"
+  },
+  "Marathi": {
+    "code": "mr",
+    "wiktionary_family": "Southern Indo-Aryan",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Malay": {
+    "code": "ms",
+    "wiktionary_family": "Malayic",
+    "top_family": "Austronesian",
+    "geo_region": "Southeast Asia / Pacific"
+  },
+  "Maltese": {
+    "code": "mt",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Burmese": {
+    "code": "my",
+    "wiktionary_family": "Burmish",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Norwegian Bokmål": {
+    "code": "nb",
+    "wiktionary_family": "North Germanic",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Nepali": {
+    "code": "ne",
+    "wiktionary_family": "Pahari",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Dutch": {
+    "code": "nl",
+    "wiktionary_family": "Low Franconian",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Norwegian Nynorsk": {
+    "code": "nn",
+    "wiktionary_family": "West Scandinavian",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Norwegian": {
+    "code": "no",
+    "wiktionary_family": "West Scandinavian",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Occitan": {
+    "code": "oc",
+    "wiktionary_family": "Occitano-Romance",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Oromo": {
+    "code": "om",
+    "wiktionary_family": "East Cushitic",
+    "top_family": "Afroasiatic (Cushitic)",
+    "geo_region": "Horn of Africa"
+  },
+  "Odia": {
+    "code": "or",
+    "wiktionary_family": "Eastern Indo-Aryan",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Ossetian": {
+    "code": "os",
+    "wiktionary_family": "Sarmatian",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Punjabi": {
+    "code": "pa",
+    "wiktionary_family": "Punjabic",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Polish": {
+    "code": "pl",
+    "wiktionary_family": "Lechitic",
+    "top_family": "Indo-European (Slavic)",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Pashto": {
+    "code": "ps",
+    "wiktionary_family": "Pathan",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Portuguese": {
+    "code": "pt",
+    "wiktionary_family": "Galician-Portuguese",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Romanian": {
+    "code": "ro",
+    "wiktionary_family": "Eastern Romance",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Russian": {
+    "code": "ru",
+    "wiktionary_family": "East Slavic",
+    "top_family": "Indo-European (Slavic)",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Sanskrit": {
+    "code": "sa",
+    "wiktionary_family": "Indo-Aryan",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Sindhi": {
+    "code": "sd",
+    "wiktionary_family": "Sindhic",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Sinhalese": {
+    "code": "si",
+    "wiktionary_family": "Insular Indo-Aryan",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Slovak": {
+    "code": "sk",
+    "wiktionary_family": "West Slavic",
+    "top_family": "Indo-European (Slavic)",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Slovene": {
+    "code": "sl",
+    "wiktionary_family": "South Slavic",
+    "top_family": "Indo-European (Slavic)",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Somali": {
+    "code": "so",
+    "wiktionary_family": "Somaloid",
+    "top_family": "Afroasiatic (Cushitic)",
+    "geo_region": "Horn of Africa"
+  },
+  "Albanian": {
+    "code": "sq",
+    "wiktionary_family": "Albanian",
+    "top_family": "Indo-European (Albanian)",
+    "geo_region": "Europe"
+  },
+  "Serbian": {
+    "code": "sr",
+    "wiktionary_family": "South Slavic",
+    "top_family": "Indo-European (Slavic)",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Swazi": {
+    "code": "ss",
+    "wiktionary_family": "Nguni",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Sundanese": {
+    "code": "su",
+    "wiktionary_family": "Malayo-Sumbawan",
+    "top_family": "Austronesian",
+    "geo_region": "Southeast Asia / Pacific"
+  },
+  "Swedish": {
+    "code": "sv",
+    "wiktionary_family": "East Scandinavian",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Swahili": {
+    "code": "sw",
+    "wiktionary_family": "Swahili",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Tamil": {
+    "code": "ta",
+    "wiktionary_family": "Tamiloid",
+    "top_family": "Dravidian",
+    "geo_region": "South Asia"
+  },
+  "Telugu": {
+    "code": "te",
+    "wiktionary_family": "Teluguic",
+    "top_family": "Dravidian",
+    "geo_region": "South Asia"
+  },
+  "Tajik": {
+    "code": "tg",
+    "wiktionary_family": "Southwestern Iranian",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Thai": {
+    "code": "th",
+    "wiktionary_family": "Southwestern Tai",
+    "top_family": "Tai-Kadai",
+    "geo_region": "Southeast Asia"
+  },
+  "Tigrinya": {
+    "code": "ti",
+    "wiktionary_family": "Ethiopian Semitic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Turkmen": {
+    "code": "tk",
+    "wiktionary_family": "Oghuz",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Tagalog": {
+    "code": "tl",
+    "wiktionary_family": "Philippine",
+    "top_family": "Austronesian",
+    "geo_region": "Southeast Asia / Pacific"
+  },
+  "Turkish": {
+    "code": "tr",
+    "wiktionary_family": "Oghuz",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Tatar": {
+    "code": "tt",
+    "wiktionary_family": "Kipchak-Bulgar",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Uyghur": {
+    "code": "ug",
+    "wiktionary_family": "Karluk",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Ukrainian": {
+    "code": "uk",
+    "wiktionary_family": "East Slavic",
+    "top_family": "Indo-European (Slavic)",
+    "geo_region": "Europe / Eurasia"
+  },
+  "Urdu": {
+    "code": "ur",
+    "wiktionary_family": "Hindustani",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Uzbek": {
+    "code": "uz",
+    "wiktionary_family": "Karluk",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Vietnamese": {
+    "code": "vi",
+    "wiktionary_family": "Vietic",
+    "top_family": "Austroasiatic",
+    "geo_region": "Southeast Asia"
+  },
+  "Wolof": {
+    "code": "wo",
+    "wiktionary_family": "Fula-Wolof",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Xhosa": {
+    "code": "xh",
+    "wiktionary_family": "Nguni",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Yiddish": {
+    "code": "yi",
+    "wiktionary_family": "High German",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Yoruba": {
+    "code": "yo",
+    "wiktionary_family": "Yoruba",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Chinese": {
+    "code": "zh",
+    "wiktionary_family": "Sinitic",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Zulu": {
+    "code": "zu",
+    "wiktionary_family": "Nguni",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Tajiki Arabic": {
+    "code": "abh",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Baharna Arabic": {
+    "code": "abv",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Iraqi Arabic": {
+    "code": "acm",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Hijazi Arabic": {
+    "code": "acw",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Omani Arabic": {
+    "code": "acx",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Cypriot Arabic": {
+    "code": "acy",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Dhofari Arabic": {
+    "code": "adf",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Tunisian Arabic": {
+    "code": "aeb",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Gulf Arabic": {
+    "code": "afb",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "South Levantine Arabic": {
+    "code": "ajp",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "North Levantine Arabic": {
+    "code": "apc",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Sudanese Arabic": {
+    "code": "apd",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Algerian Arabic": {
+    "code": "arq",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Najdi Arabic": {
+    "code": "ars",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Moroccan Arabic": {
+    "code": "ary",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Egyptian Arabic": {
+    "code": "arz",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Uzbeki Arabic": {
+    "code": "auz",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Libyan Arabic": {
+    "code": "ayl",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Yemeni Arabic": {
+    "code": "ayn",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "North Mesopotamian Arabic": {
+    "code": "ayp",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Hassaniya Arabic": {
+    "code": "mey",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Juba Arabic": {
+    "code": "pga",
+    "wiktionary_family": "creole or pidgin",
+    "top_family": "Creole / Pidgin",
+    "geo_region": "Various"
+  },
+  "Siculo-Arabic": {
+    "code": "sqr",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Shihhi Arabic": {
+    "code": "ssh",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Chadian Arabic": {
+    "code": "shu",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Andalusian Arabic": {
+    "code": "xaa",
+    "wiktionary_family": "Arabic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Assyrian Neo-Aramaic": {
+    "code": "aii",
+    "wiktionary_family": "Northeastern Neo-Aramaic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Classical Syriac": {
+    "code": "syc",
+    "wiktionary_family": "Eastern Aramaic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Aramaic": {
+    "code": "arc",
+    "wiktionary_family": "Aramaic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Turoyo": {
+    "code": "tru",
+    "wiktionary_family": "Central Neo-Aramaic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Lishana Deni": {
+    "code": "lsd",
+    "wiktionary_family": "Northeastern Neo-Aramaic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Asturian": {
+    "code": "ast",
+    "wiktionary_family": "Asturleonese",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Atong (India)": {
+    "code": "aot",
+    "wiktionary_family": "Bodo-Garo",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Bakhtiari": {
+    "code": "bqi",
+    "wiktionary_family": "Southwestern Iranian",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Domari": {
+    "code": "rmt",
+    "wiktionary_family": "Central Indo-Aryan",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Gurani": {
+    "code": "hac",
+    "wiktionary_family": "Zaza-Gorani",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Harari": {
+    "code": "har",
+    "wiktionary_family": "Ethiopian Semitic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Sylheti": {
+    "code": "syl",
+    "wiktionary_family": "Bengali-Assamese",
+    "top_family": "Indo-European (Indo-Aryan)",
+    "geo_region": "South Asia"
+  },
+  "Tashelhit": {
+    "code": "shi",
+    "wiktionary_family": "Berber",
+    "top_family": "Afroasiatic (Berber)",
+    "geo_region": "North Africa"
+  },
+  "Nobiin": {
+    "code": "fia",
+    "wiktionary_family": "Nubian",
+    "top_family": "Nilo-Saharan",
+    "geo_region": "Northeast / East Africa"
+  },
+  "Bulgar": {
+    "code": "xbo",
+    "wiktionary_family": "Oghur",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Girirra": {
+    "code": "gii",
+    "wiktionary_family": "Somaloid",
+    "top_family": "Afroasiatic (Cushitic)",
+    "geo_region": "Horn of Africa"
+  },
+  "Chakali": {
+    "code": "cli",
+    "wiktionary_family": "Western Gurunsi",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Kasem": {
+    "code": "xsm",
+    "wiktionary_family": "Northern Gurunsi",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Kumzari": {
+    "code": "zum",
+    "wiktionary_family": "Southwestern Iranian",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Mwani": {
+    "code": "wmw",
+    "wiktionary_family": "Swahili",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Farefare": {
+    "code": "gur",
+    "wiktionary_family": "Moré",
+    "top_family": "Niger-Congo (Gur)",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Moore": {
+    "code": "mos",
+    "wiktionary_family": "Moré",
+    "top_family": "Niger-Congo (Gur)",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Dongxiang": {
+    "code": "sce",
+    "wiktionary_family": "Shirongolic",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Central Kurdish": {
+    "code": "ckb",
+    "wiktionary_family": "Kurdish",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Northern Kurdish": {
+    "code": "kmr",
+    "wiktionary_family": "Kurdish",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Southern Kurdish": {
+    "code": "sdh",
+    "wiktionary_family": "Kurdish",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Biblical Hebrew": {
+    "code": "hbo",
+    "wiktionary_family": "Canaanite",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Judeo-Persian": {
+    "code": "jpr",
+    "wiktionary_family": "Southwestern Iranian",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Ladino": {
+    "code": "lad",
+    "wiktionary_family": "Castilian",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Mazanderani": {
+    "code": "mzn",
+    "wiktionary_family": "Mazanderani-Shahmirzadi",
+    "top_family": "Kartvelian",
+    "geo_region": "Caucasus"
+  },
+  "Gilaki": {
+    "code": "glk",
+    "wiktionary_family": "Caspian",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Northern Luri": {
+    "code": "lrc",
+    "wiktionary_family": "Southwestern Iranian",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Southern Luri": {
+    "code": "luz",
+    "wiktionary_family": "Southwestern Iranian",
+    "top_family": "Indo-European (Iranian)",
+    "geo_region": "Middle East / Central Asia"
+  },
+  "Akoose": {
+    "code": "bss",
+    "wiktionary_family": "Manenguba",
+    "top_family": "Niger-Congo",
+    "geo_region": "Sub-Saharan Africa"
+  },
+  "Eastern Min": {
+    "code": "cdo",
+    "wiktionary_family": "Coastal Min",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Puxian Min": {
+    "code": "cpx",
+    "wiktionary_family": "Coastal Min",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Huizhou": {
+    "code": "czh",
+    "wiktionary_family": "Sinitic",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Gan": {
+    "code": "gan",
+    "wiktionary_family": "Sinitic",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Hakka": {
+    "code": "hak",
+    "wiktionary_family": "Sinitic",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Xiang": {
+    "code": "hsn",
+    "wiktionary_family": "Sinitic",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Northern Min": {
+    "code": "mnp",
+    "wiktionary_family": "Inland Min",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Min Nan": {
+    "code": "nan",
+    "wiktionary_family": "Coastal Min",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Wu": {
+    "code": "wuu",
+    "wiktionary_family": "Sinitic",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Cantonese": {
+    "code": "yue",
+    "wiktionary_family": "Yue",
+    "top_family": "Sino-Tibetan",
+    "geo_region": "East / Southeast Asia"
+  },
+  "Laz": {
+    "code": "lzz",
+    "wiktionary_family": "Zan",
+    "top_family": "Kartvelian",
+    "geo_region": "Caucasus"
+  },
+  "Svan": {
+    "code": "sva",
+    "wiktionary_family": "Kartvelian",
+    "top_family": "Kartvelian",
+    "geo_region": "Caucasus"
+  },
+  "Mingrelian": {
+    "code": "xmf",
+    "wiktionary_family": "Zan",
+    "top_family": "Kartvelian",
+    "geo_region": "Caucasus"
+  },
+  "Old Georgian": {
+    "code": "oge",
+    "wiktionary_family": "Georgian-Zan",
+    "top_family": "Kartvelian",
+    "geo_region": "Caucasus"
+  },
+  "Syriac": {
+    "code": "syr",
+    "wiktionary_family": "Eastern Aramaic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Coptic": {
+    "code": "cop",
+    "wiktionary_family": "Egyptian",
+    "top_family": "Afroasiatic (Egyptian)",
+    "geo_region": "North Africa"
+  },
+  "Egyptian": {
+    "code": "egy",
+    "wiktionary_family": "Egyptian",
+    "top_family": "Afroasiatic (Egyptian)",
+    "geo_region": "North Africa"
+  },
+  "Akkadian": {
+    "code": "akk",
+    "wiktionary_family": "East Semitic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Phoenician": {
+    "code": "phn",
+    "wiktionary_family": "Canaanite",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Ugaritic": {
+    "code": "ugr",
+    "wiktionary_family": "Northwest Semitic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Punic": {
+    "code": "xpu",
+    "wiktionary_family": "Canaanite",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Moabite": {
+    "code": "obm",
+    "wiktionary_family": "Canaanite",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Ge'ez": {
+    "code": "gez",
+    "wiktionary_family": "Ethiopian Semitic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Tigre": {
+    "code": "tig",
+    "wiktionary_family": "Ethiopian Semitic",
+    "top_family": "Afroasiatic (Semitic)",
+    "geo_region": "Middle East / Horn of Africa"
+  },
+  "Wolaytta": {
+    "code": "wal",
+    "wiktionary_family": "North Ometo",
+    "top_family": "Afroasiatic (Omotic)",
+    "geo_region": "Horn of Africa"
+  },
+  "Sidamo": {
+    "code": "sid",
+    "wiktionary_family": "Highland East Cushitic",
+    "top_family": "Afroasiatic (Cushitic)",
+    "geo_region": "Horn of Africa"
+  },
+  "Hatam": {
+    "code": "had",
+    "wiktionary_family": "isolate",
+    "top_family": "Language Isolate",
+    "geo_region": "Various"
+  },
+  "Scots": {
+    "code": "sco",
+    "wiktionary_family": "Anglic",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Old French": {
+    "code": "fro",
+    "wiktionary_family": "Oïl",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Middle French": {
+    "code": "frm",
+    "wiktionary_family": "Oïl",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Old High German": {
+    "code": "goh",
+    "wiktionary_family": "High German",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Middle High German": {
+    "code": "gmh",
+    "wiktionary_family": "High German",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Old English": {
+    "code": "ang",
+    "wiktionary_family": "Anglic",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Middle English": {
+    "code": "enm",
+    "wiktionary_family": "Anglic",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Old Norse": {
+    "code": "non",
+    "wiktionary_family": "North Germanic",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Gothic": {
+    "code": "got",
+    "wiktionary_family": "East Germanic",
+    "top_family": "Indo-European (Germanic)",
+    "geo_region": "Europe"
+  },
+  "Old Spanish": {
+    "code": "osp",
+    "wiktionary_family": "Castilian",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Old Occitan": {
+    "code": "pro",
+    "wiktionary_family": "Occitano-Romance",
+    "top_family": "Indo-European (Romance)",
+    "geo_region": "Europe"
+  },
+  "Ottoman Turkish": {
+    "code": "ota",
+    "wiktionary_family": "Oghuz",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Chagatai": {
+    "code": "chg",
+    "wiktionary_family": "Karluk",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Karaim": {
+    "code": "kdr",
+    "wiktionary_family": "Kipchak-Cuman",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Crimean Tatar": {
+    "code": "crh",
+    "wiktionary_family": "Kipchak-Cuman",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Nogai": {
+    "code": "nog",
+    "wiktionary_family": "Kipchak-Nogai",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Yakut": {
+    "code": "sah",
+    "wiktionary_family": "North Siberian Turkic",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Tuvan": {
+    "code": "tyv",
+    "wiktionary_family": "South Siberian Turkic",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Karakalpak": {
+    "code": "kaa",
+    "wiktionary_family": "Kipchak-Nogai",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Kumyk": {
+    "code": "kum",
+    "wiktionary_family": "Kipchak-Cuman",
+    "top_family": "Turkic",
+    "geo_region": "Central Asia / Middle East"
+  },
+  "Buryat": {
+    "code": "bua",
+    "wiktionary_family": "Central Mongolic",
+    "top_family": "Mongolic",
+    "geo_region": "East / Central Asia"
+  },
+  "Kalmyk": {
+    "code": "xal",
+    "wiktionary_family": "Central Mongolic",
+    "top_family": "Mongolic",
+    "geo_region": "East / Central Asia"
+  },
+  "Metlatónoc Mixtec": {
+    "code": "mxv",
+    "wiktionary_family": "Mixtec",
+    "top_family": "Oto-Manguean",
+    "geo_region": "Unknown"
+  },
+  "Lojban": {
+    "code": "jbo",
+    "wiktionary_family": "constructed",
+    "top_family": "Constructed Language",
+    "geo_region": "Global"
+  },
+  "Klingon": {
+    "code": "tlh",
+    "wiktionary_family": "constructed",
+    "top_family": "Constructed Language",
+    "geo_region": "Global"
+  },
+  "Quenya": {
+    "code": "qya",
+    "wiktionary_family": "constructed",
+    "top_family": "Constructed Language",
+    "geo_region": "Global"
+  },
+  "Naʼvi": {
+    "code": "art-nav",
+    "wiktionary_family": "constructed",
+    "top_family": "Constructed Language",
+    "geo_region": "Global"
+  }
+}
